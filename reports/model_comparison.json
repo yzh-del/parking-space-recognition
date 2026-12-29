@@ -1,0 +1,71 @@
+{
+  "reference_image": "2012-09-12_06_36_36_jpg.rf.08869047c7e9f62f5ce9334546b52958.jpg",
+  "images_evaluated": 1216,
+  "models": [
+    {
+      "model": "NCC像素比较",
+      "total_samples": 10479,
+      "tp": 4353,
+      "fp": 3271,
+      "tn": 2384,
+      "fn": 471,
+      "accuracy": 0.6429,
+      "precision": 0.571,
+      "recall": 0.9024,
+      "f1": 0.6994,
+      "avg_image_accuracy": 0.6241,
+      "images_evaluated": 1216,
+      "inference_time": 12.5,
+      "fps": 97.6
+    },
+    {
+      "model": "边缘纹理统计",
+      "total_samples": 10479,
+      "tp": 2536,
+      "fp": 2879,
+      "tn": 2776,
+      "fn": 2288,
+      "accuracy": 0.5069,
+      "precision": 0.4683,
+      "recall": 0.5257,
+      "f1": 0.4954,
+      "avg_image_accuracy": 0.5023,
+      "images_evaluated": 1216,
+      "inference_time": 4.4,
+      "fps": 277.8
+    },
+    {
+      "model": "颜色直方图",
+      "total_samples": 10479,
+      "tp": 1912,
+      "fp": 1973,
+      "tn": 3682,
+      "fn": 2912,
+      "accuracy": 0.5338,
+      "precision": 0.4921,
+      "recall": 0.3964,
+      "f1": 0.4391,
+      "avg_image_accuracy": 0.5275,
+      "images_evaluated": 1216,
+      "inference_time": 4.6,
+      "fps": 265.8
+    },
+    {
+      "model": "背景减除(MOG2)",
+      "total_samples": 10479,
+      "tp": 4715,
+      "fp": 5382,
+      "tn": 273,
+      "fn": 109,
+      "accuracy": 0.476,
+      "precision": 0.467,
+      "recall": 0.9774,
+      "f1": 0.632,
+      "avg_image_accuracy": 0.4818,
+      "images_evaluated": 1216,
+      "inference_time": 5.1,
+      "fps": 237.1
+    }
+  ],
+  "best_model": "NCC像素比较"
+}
